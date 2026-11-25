@@ -1,4 +1,21 @@
 services:
+  gateway:
+    build: ./gateway
+    ports:
+      - "5003:5003"
+    environment:
+      LEDGER_URL: http://ledger:5002
+      FRAUD_URL: http://fraud-checker:5001
+    depends_on:
+      - ledger
+      - fraud-checker
+    networks:
+      - payment_net
+
+  fraud-checker:
+    build: ./fraud-checker
+    networks:
+      - payment_net
   ledger:
     build: ./ledger
     ports:
