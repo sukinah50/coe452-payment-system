@@ -49,7 +49,7 @@ def payments():
         )
         if f.status_code != 200:
             return error("Fraud checker failed")
-        fraud_result = f.json().get("result")
+        fraud_result = f.json().get("status")
         if fraud_result not in ("PASS", "FLAGGED"):
             return error("Unexpected fraud checker response")
 
