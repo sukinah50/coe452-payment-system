@@ -35,7 +35,7 @@ def payments():
         # 1. Duplicate check: if the ID exists, return the previous result
         r = requests.get(f"{LEDGER_URL}/transactions/{txn_id}", timeout=TIMEOUT)
         if r.status_code == 200:
-            return jsonify(r.json()), 200
+            return jsonify({"status": r.json().get("status"), "transaction_id": txn_id}), 200
         if r.status_code != 404:
             return error("Ledger lookup failed")
 
