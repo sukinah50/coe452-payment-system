@@ -1,0 +1,29 @@
+services:
+  ledger:
+    build: ./ledger
+    ports:
+      - "5002:5002"
+    environment:
+      DATABASE_URL: postgresql://ledger_admin:${DB_PASSWORD}@db:5432/payment_db
+    depends_on:
+      - db
+    networks:
+      - payment_net
+
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: ledger_admin
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: payment_db
+    volumes:
+      - db_data:/var/lib/postgresql/data
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+    networks:
+      - payment_net
+
+volumes:
+  db_data:
+
+networks:
+  payment_net:
