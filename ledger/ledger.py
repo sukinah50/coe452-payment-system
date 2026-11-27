@@ -17,6 +17,9 @@ import os
 # Get database connection details
 DATABASE_URL = os.environ.get("DATABASE_URL") #the database address , username, password, and database name are stored in the DATABASE_URL environment variable
 
+if not DATABASE_URL:
+    raise SystemExit("DATABASE_URL is not set")
+
 # Function to connect to PostgreSQL
 def get_db_connection():
     return psycopg2.connect(DATABASE_URL)
