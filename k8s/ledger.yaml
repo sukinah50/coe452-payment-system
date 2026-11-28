@@ -3,7 +3,6 @@ kind: Deployment
 metadata:
   name: ledger
 spec:
-  replicas: 1
   selector:
     matchLabels:
       app: ledger
