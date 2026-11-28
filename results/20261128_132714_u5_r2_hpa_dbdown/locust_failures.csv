@@ -1,0 +1,3 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+POST,/payments,HTTPError('504 Server Error: GATEWAY TIMEOUT for url: /payments'),25,2026-11-28T18:29:35Z,2026-11-28T18:29:57Z
+POST,/payments,HTTPError('502 Server Error: BAD GATEWAY for url: /payments'),60,2026-11-28T18:29:23Z,2026-11-28T18:29:55Z

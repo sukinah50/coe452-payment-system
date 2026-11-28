@@ -1,0 +1,3 @@
+elapsed_s,event
+60,deleted pod/ledger-7f6b959895-rcshb
+101,ledger recovered after 35s

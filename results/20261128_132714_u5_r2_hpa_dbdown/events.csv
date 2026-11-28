@@ -1,0 +1,4 @@
+elapsed_s,event
+60,db scaled to 0
+93,db scaled to 1
+101,db recovered after 7s

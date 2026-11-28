@@ -1,0 +1,3 @@
+elapsed_s,event
+61,deleted pod/db-6444ccfcdd-ljmr7
+99,db recovered after 34s

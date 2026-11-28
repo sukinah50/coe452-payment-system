@@ -1,0 +1,11 @@
+Test: users=5 rate=2 duration=120s mode=hpa fault=dbdown
+Requests: 300   Failures: 85 (28.3%)   RPS: 2.514294864360866
+Response time (ms): avg=1564.3702258800017  median=1300  p95=3500
+Max gateway replicas: 5
+Successful requests (HTTP 200): 215   Rows added to DB: 218
+Data check OK: no confirmed payment is missing from the database
+Events:
+elapsed_s,event
+60,db scaled to 0
+93,db scaled to 1
+101,db recovered after 7s

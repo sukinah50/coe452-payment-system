@@ -1,0 +1,10 @@
+Test: users=5 rate=2 duration=120s mode=hpa fault=gateway
+Requests: 265   Failures: 0 (0.0%)   RPS: 2.2957697393001713
+Response time (ms): avg=1742.8602728905403  median=1700  p95=2700
+Max gateway replicas: 5
+Successful requests (HTTP 200): 265   Rows added to DB: 270
+Data check OK: no confirmed payment is missing from the database
+Events:
+elapsed_s,event
+60,deleted pod/gateway-6774776bcb-c69kg
+103,gateway recovered after 39s

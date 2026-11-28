@@ -85,11 +85,12 @@ reset_state() {
   for d in db fraud-checker ledger gateway; do
     wait_ready "$d" 1 || { log "ERROR: $d is not ready"; exit 1; }
   done
+  log "Letting CPU settle for ${SETTLE}s..."
+  sleep "$SETTLE"
+  # Apply the HPA only after the settle, so it never reads stale CPU metrics left over from the previous run
   if [ "$MODE" = "hpa" ]; then
     kubectl apply -f k8s/hpa.yaml >/dev/null
   fi
-  log "Letting CPU settle for ${SETTLE}s..."
-  sleep "$SETTLE"
 }
 
 start_logger() {

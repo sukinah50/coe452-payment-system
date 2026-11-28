@@ -1,0 +1,10 @@
+Test: users=5 rate=2 duration=120s mode=hpa fault=db
+Requests: 261   Failures: 93 (35.6%)   RPS: 2.2645805060037647
+Response time (ms): avg=1766.1637870612994  median=1800  p95=3400
+Max gateway replicas: 5
+Successful requests (HTTP 200): 168   Rows added to DB: 173
+Data check OK: no confirmed payment is missing from the database
+Events:
+elapsed_s,event
+61,deleted pod/db-6444ccfcdd-ljmr7
+99,db recovered after 34s

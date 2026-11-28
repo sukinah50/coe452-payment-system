@@ -1,0 +1,9 @@
+elapsed_s,gateway_ready,gateway_desired,ledger_ready,fraud_ready,db_ready
+0,1,4,1,1,1
+15,1,5,1,1,1
+29,4,5,1,1,1
+42,5,5,1,1,1
+55,5,5,1,1,1
+78,4,5,1,1,1
+95,4,5,1,1,1
+112,5,5,1,1,1
