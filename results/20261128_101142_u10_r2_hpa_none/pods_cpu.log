@@ -1,0 +1,144 @@
+--- t=0s
+db-6444ccfcdd-ljmr7              42m    25Mi   
+fraud-checker-556995496b-w6nqs   5m     22Mi   
+gateway-6774776bcb-4wlbz         162m   25Mi   
+gateway-6774776bcb-75sxd         114m   25Mi   
+gateway-6774776bcb-c69kg         3m     26Mi   
+gateway-6774776bcb-cd7l7         188m   25Mi   
+gateway-6774776bcb-zrn7h         123m   25Mi   
+ledger-7f6b959895-rcshb          3m     35Mi   
+--- t=10s
+db-6444ccfcdd-ljmr7              42m    25Mi   
+fraud-checker-556995496b-w6nqs   5m     22Mi   
+gateway-6774776bcb-4wlbz         162m   25Mi   
+gateway-6774776bcb-75sxd         114m   25Mi   
+gateway-6774776bcb-c69kg         3m     26Mi   
+gateway-6774776bcb-cd7l7         188m   25Mi   
+gateway-6774776bcb-zrn7h         123m   25Mi   
+ledger-7f6b959895-rcshb          3m     35Mi   
+--- t=23s
+db-6444ccfcdd-ljmr7              42m    25Mi   
+fraud-checker-556995496b-w6nqs   5m     22Mi   
+gateway-6774776bcb-4wlbz         162m   25Mi   
+gateway-6774776bcb-75sxd         114m   25Mi   
+gateway-6774776bcb-c69kg         3m     26Mi   
+gateway-6774776bcb-cd7l7         188m   25Mi   
+gateway-6774776bcb-zrn7h         123m   25Mi   
+ledger-7f6b959895-rcshb          3m     35Mi   
+--- t=37s
+db-6444ccfcdd-ljmr7              42m    25Mi   
+fraud-checker-556995496b-w6nqs   5m     22Mi   
+gateway-6774776bcb-4wlbz         162m   25Mi   
+gateway-6774776bcb-75sxd         114m   25Mi   
+gateway-6774776bcb-c69kg         3m     26Mi   
+gateway-6774776bcb-cd7l7         188m   25Mi   
+gateway-6774776bcb-zrn7h         123m   25Mi   
+ledger-7f6b959895-rcshb          3m     35Mi   
+--- t=49s
+db-6444ccfcdd-ljmr7              42m    25Mi   
+fraud-checker-556995496b-w6nqs   5m     22Mi   
+gateway-6774776bcb-4wlbz         162m   25Mi   
+gateway-6774776bcb-75sxd         114m   25Mi   
+gateway-6774776bcb-c69kg         3m     26Mi   
+gateway-6774776bcb-cd7l7         188m   25Mi   
+gateway-6774776bcb-zrn7h         123m   25Mi   
+ledger-7f6b959895-rcshb          3m     35Mi   
+--- t=62s
+db-6444ccfcdd-ljmr7              476m   29Mi   
+fraud-checker-556995496b-w6nqs   66m    22Mi   
+gateway-6774776bcb-4wlbz         57m    26Mi   
+gateway-6774776bcb-75sxd         44m    26Mi   
+gateway-6774776bcb-c69kg         45m    27Mi   
+gateway-6774776bcb-cd7l7         48m    26Mi   
+gateway-6774776bcb-zrn7h         68m    26Mi   
+ledger-7f6b959895-rcshb          329m   37Mi   
+--- t=73s
+db-6444ccfcdd-ljmr7              476m   29Mi   
+fraud-checker-556995496b-w6nqs   66m    22Mi   
+gateway-6774776bcb-4wlbz         57m    26Mi   
+gateway-6774776bcb-75sxd         44m    26Mi   
+gateway-6774776bcb-c69kg         45m    27Mi   
+gateway-6774776bcb-cd7l7         48m    26Mi   
+gateway-6774776bcb-zrn7h         68m    26Mi   
+ledger-7f6b959895-rcshb          329m   37Mi   
+--- t=85s
+db-6444ccfcdd-ljmr7              476m   29Mi   
+fraud-checker-556995496b-w6nqs   66m    22Mi   
+gateway-6774776bcb-4wlbz         57m    26Mi   
+gateway-6774776bcb-75sxd         44m    26Mi   
+gateway-6774776bcb-c69kg         45m    27Mi   
+gateway-6774776bcb-cd7l7         48m    26Mi   
+gateway-6774776bcb-zrn7h         68m    26Mi   
+ledger-7f6b959895-rcshb          329m   37Mi   
+--- t=97s
+db-6444ccfcdd-ljmr7              476m   29Mi   
+fraud-checker-556995496b-w6nqs   66m    22Mi   
+gateway-6774776bcb-4wlbz         57m    26Mi   
+gateway-6774776bcb-75sxd         44m    26Mi   
+gateway-6774776bcb-c69kg         45m    27Mi   
+gateway-6774776bcb-cd7l7         48m    26Mi   
+gateway-6774776bcb-zrn7h         68m    26Mi   
+ledger-7f6b959895-rcshb          329m   37Mi   
+--- t=109s
+db-6444ccfcdd-ljmr7              476m   29Mi   
+fraud-checker-556995496b-w6nqs   66m    22Mi   
+gateway-6774776bcb-4wlbz         57m    26Mi   
+gateway-6774776bcb-75sxd         44m    26Mi   
+gateway-6774776bcb-c69kg         45m    27Mi   
+gateway-6774776bcb-cd7l7         48m    26Mi   
+gateway-6774776bcb-zrn7h         68m    26Mi   
+ledger-7f6b959895-rcshb          329m   37Mi   
+--- t=124s
+db-6444ccfcdd-ljmr7              512m   27Mi   
+fraud-checker-556995496b-w6nqs   78m    22Mi   
+gateway-6774776bcb-4wlbz         54m    26Mi   
+gateway-6774776bcb-75sxd         58m    27Mi   
+gateway-6774776bcb-c69kg         61m    26Mi   
+gateway-6774776bcb-cd7l7         68m    27Mi   
+gateway-6774776bcb-zrn7h         60m    26Mi   
+ledger-7f6b959895-rcshb          455m   37Mi   
+--- t=136s
+db-6444ccfcdd-ljmr7              512m   27Mi   
+fraud-checker-556995496b-w6nqs   78m    22Mi   
+gateway-6774776bcb-4wlbz         54m    26Mi   
+gateway-6774776bcb-75sxd         58m    27Mi   
+gateway-6774776bcb-c69kg         61m    26Mi   
+gateway-6774776bcb-cd7l7         68m    27Mi   
+gateway-6774776bcb-zrn7h         60m    26Mi   
+ledger-7f6b959895-rcshb          455m   37Mi   
+--- t=148s
+db-6444ccfcdd-ljmr7              512m   27Mi   
+fraud-checker-556995496b-w6nqs   78m    22Mi   
+gateway-6774776bcb-4wlbz         54m    26Mi   
+gateway-6774776bcb-75sxd         58m    27Mi   
+gateway-6774776bcb-c69kg         61m    26Mi   
+gateway-6774776bcb-cd7l7         68m    27Mi   
+gateway-6774776bcb-zrn7h         60m    26Mi   
+ledger-7f6b959895-rcshb          455m   37Mi   
+--- t=162s
+db-6444ccfcdd-ljmr7              512m   27Mi   
+fraud-checker-556995496b-w6nqs   78m    22Mi   
+gateway-6774776bcb-4wlbz         54m    26Mi   
+gateway-6774776bcb-75sxd         58m    27Mi   
+gateway-6774776bcb-c69kg         61m    26Mi   
+gateway-6774776bcb-cd7l7         68m    27Mi   
+gateway-6774776bcb-zrn7h         60m    26Mi   
+ledger-7f6b959895-rcshb          455m   37Mi   
+--- t=174s
+db-6444ccfcdd-ljmr7              536m   30Mi   
+fraud-checker-556995496b-w6nqs   80m    22Mi   
+gateway-6774776bcb-4wlbz         56m    26Mi   
+gateway-6774776bcb-75sxd         48m    26Mi   
+gateway-6774776bcb-c69kg         66m    26Mi   
+gateway-6774776bcb-cd7l7         55m    27Mi   
+gateway-6774776bcb-zrn7h         55m    26Mi   
+ledger-7f6b959895-rcshb          437m   37Mi   
+--- t=186s
+db-6444ccfcdd-ljmr7              536m   30Mi   
+fraud-checker-556995496b-w6nqs   80m    22Mi   
+gateway-6774776bcb-4wlbz         56m    26Mi   
+gateway-6774776bcb-75sxd         48m    26Mi   
+gateway-6774776bcb-c69kg         66m    26Mi   
+gateway-6774776bcb-cd7l7         55m    27Mi   
+gateway-6774776bcb-zrn7h         55m    26Mi   
+ledger-7f6b959895-rcshb          437m   37Mi   

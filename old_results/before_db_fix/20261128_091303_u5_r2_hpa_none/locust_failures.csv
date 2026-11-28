@@ -1,0 +1,2 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+POST,/payments,HTTPError('502 Server Error: BAD GATEWAY for url: /payments'),6,2026-11-28T14:14:48Z,2026-11-28T14:14:49Z

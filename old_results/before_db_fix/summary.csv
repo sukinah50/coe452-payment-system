@@ -1,0 +1,2 @@
+timestamp,users,spawn_rate,duration_s,mode,fault,requests,failures,failure_pct,rps,avg_ms,median_ms,p95_ms,max_gateway_replicas,rows_added
+20261128_091303,5,2,60,hpa,none,268,6,2.2,4.675711894560105,658.6170749291078,570,1400,2,262

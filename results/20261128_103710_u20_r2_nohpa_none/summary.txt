@@ -1,0 +1,8 @@
+Test: users=20 rate=2 duration=180s mode=nohpa fault=none
+Requests: 680   Failures: 3 (0.4%)   RPS: 3.7927526241573655
+Response time (ms): avg=4399.521381772058  median=3400  p95=14000
+Max gateway replicas: 1
+Successful requests (HTTP 200): 677   Rows added to DB: 693
+Data check OK: no confirmed payment is missing from the database
+Events:
+elapsed_s,event

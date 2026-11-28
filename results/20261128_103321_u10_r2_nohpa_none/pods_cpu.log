@@ -1,0 +1,85 @@
+--- t=0s
+db-6444ccfcdd-ljmr7              391m   26Mi   
+fraud-checker-556995496b-w6nqs   59m    22Mi   
+gateway-6774776bcb-c69kg         201m   27Mi   
+ledger-7f6b959895-rcshb          287m   37Mi   
+--- t=13s
+db-6444ccfcdd-ljmr7              391m   26Mi   
+fraud-checker-556995496b-w6nqs   59m    22Mi   
+gateway-6774776bcb-c69kg         201m   27Mi   
+ledger-7f6b959895-rcshb          287m   37Mi   
+--- t=23s
+db-6444ccfcdd-ljmr7              127m   26Mi   
+fraud-checker-556995496b-w6nqs   15m    22Mi   
+gateway-6774776bcb-c69kg         17m    28Mi   
+ledger-7f6b959895-rcshb          48m    38Mi   
+--- t=34s
+db-6444ccfcdd-ljmr7              127m   26Mi   
+fraud-checker-556995496b-w6nqs   15m    22Mi   
+gateway-6774776bcb-c69kg         17m    28Mi   
+ledger-7f6b959895-rcshb          48m    38Mi   
+--- t=47s
+db-6444ccfcdd-ljmr7              127m   26Mi   
+fraud-checker-556995496b-w6nqs   15m    22Mi   
+gateway-6774776bcb-c69kg         17m    28Mi   
+ledger-7f6b959895-rcshb          48m    38Mi   
+--- t=58s
+db-6444ccfcdd-ljmr7              127m   26Mi   
+fraud-checker-556995496b-w6nqs   15m    22Mi   
+gateway-6774776bcb-c69kg         17m    28Mi   
+ledger-7f6b959895-rcshb          48m    38Mi   
+--- t=69s
+db-6444ccfcdd-ljmr7              127m   26Mi   
+fraud-checker-556995496b-w6nqs   15m    22Mi   
+gateway-6774776bcb-c69kg         17m    28Mi   
+ledger-7f6b959895-rcshb          48m    38Mi   
+--- t=81s
+db-6444ccfcdd-ljmr7              458m   33Mi   
+fraud-checker-556995496b-w6nqs   74m    22Mi   
+gateway-6774776bcb-c69kg         325m   28Mi   
+ledger-7f6b959895-rcshb          391m   38Mi   
+--- t=93s
+db-6444ccfcdd-ljmr7              458m   33Mi   
+fraud-checker-556995496b-w6nqs   74m    22Mi   
+gateway-6774776bcb-c69kg         325m   28Mi   
+ledger-7f6b959895-rcshb          391m   38Mi   
+--- t=104s
+db-6444ccfcdd-ljmr7              458m   33Mi   
+fraud-checker-556995496b-w6nqs   74m    22Mi   
+gateway-6774776bcb-c69kg         325m   28Mi   
+ledger-7f6b959895-rcshb          391m   38Mi   
+--- t=115s
+db-6444ccfcdd-ljmr7              458m   33Mi   
+fraud-checker-556995496b-w6nqs   74m    22Mi   
+gateway-6774776bcb-c69kg         325m   28Mi   
+ledger-7f6b959895-rcshb          391m   38Mi   
+--- t=126s
+db-6444ccfcdd-ljmr7              458m   33Mi   
+fraud-checker-556995496b-w6nqs   74m    22Mi   
+gateway-6774776bcb-c69kg         325m   28Mi   
+ledger-7f6b959895-rcshb          391m   38Mi   
+--- t=139s
+db-6444ccfcdd-ljmr7              471m   27Mi   
+fraud-checker-556995496b-w6nqs   76m    23Mi   
+gateway-6774776bcb-c69kg         293m   28Mi   
+ledger-7f6b959895-rcshb          408m   37Mi   
+--- t=151s
+db-6444ccfcdd-ljmr7              471m   27Mi   
+fraud-checker-556995496b-w6nqs   76m    23Mi   
+gateway-6774776bcb-c69kg         293m   28Mi   
+ledger-7f6b959895-rcshb          408m   37Mi   
+--- t=163s
+db-6444ccfcdd-ljmr7              471m   27Mi   
+fraud-checker-556995496b-w6nqs   76m    23Mi   
+gateway-6774776bcb-c69kg         293m   28Mi   
+ledger-7f6b959895-rcshb          408m   37Mi   
+--- t=174s
+db-6444ccfcdd-ljmr7              471m   27Mi   
+fraud-checker-556995496b-w6nqs   76m    23Mi   
+gateway-6774776bcb-c69kg         293m   28Mi   
+ledger-7f6b959895-rcshb          408m   37Mi   
+--- t=185s
+db-6444ccfcdd-ljmr7              471m   27Mi   
+fraud-checker-556995496b-w6nqs   76m    23Mi   
+gateway-6774776bcb-c69kg         293m   28Mi   
+ledger-7f6b959895-rcshb          408m   37Mi   
