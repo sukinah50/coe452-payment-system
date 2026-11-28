@@ -51,6 +51,12 @@ spec:
             exec:
               command: ["pg_isready", "-U", "ledger_admin", "-d", "payment_db"]
             periodSeconds: 5
+            timeoutSeconds: 5
+            failureThreshold: 3
+          resources:
+            requests:
+              cpu: 250m
+              memory: 128Mi
       volumes:
         - name: data
           persistentVolumeClaim:
